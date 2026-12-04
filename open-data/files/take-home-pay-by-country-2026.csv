@@ -1,0 +1,49 @@
+salary_usd,key,country,currency,gross_local,net_local,net_usd,tax_and_contributions_pct,rank
+30000,au,Australia,AUD,45300,40604,26867,10.4,1
+30000,us-tx,United States — Texas (no state income tax),USD,30000,26285,26285,12.4,2
+30000,uk,United Kingdom — England,GBP,23100,20152,26161,12.8,3
+30000,us-ca,United States — California,USD,30000,25673,25673,14.4,4
+30000,ca,Canada — Ontario,CAD,42800,34908,24480,18.4,5
+30000,in,India — new regime,INR,2789000,2211692,23788,20.7,6
+30000,fr,"France — non-cadre, single",EUR,27700,21151,22900,23.6,7
+30000,de,Germany — Steuerklasse I,EUR,27700,19893,21538,28.2,8
+50000,us-tx,United States — Texas (no state income tax),USD,50000,42355,42355,15.3,1
+50000,us-ca,United States — California,USD,50000,40665,40665,18.7,2
+50000,uk,United Kingdom — England,GBP,38500,31240,40555,18.9,3
+50000,au,Australia,AUD,75600,60888,40288,19.5,4
+50000,ca,Canada — Ontario,CAD,71300,54640,38317,23.4,5
+50000,in,India — new regime,INR,4649000,3379772,36352,27.3,6
+50000,fr,"France — non-cadre, single",EUR,46200,32980,35707,28.6,7
+50000,de,Germany — Steuerklasse I,EUR,46200,30294,32800,34.4,8
+75000,us-tx,United States — Texas (no state income tax),USD,75000,61592,61592,17.9,1
+75000,us-ca,United States — California,USD,75000,57843,57843,22.9,2
+75000,au,Australia,AUD,113300,86524,57251,23.6,3
+75000,uk,United Kingdom — England,GBP,57800,44081,57226,23.7,4
+75000,ca,Canada — Ontario,CAD,106900,78934,55355,26.2,5
+75000,in,India — new regime,INR,6973000,4667706,50205,33.1,6
+75000,fr,"France — non-cadre, single",EUR,69300,46264,50090,33.2,7
+75000,de,Germany — Steuerklasse I,EUR,69300,42221,45713,39.1,8
+100000,us-tx,United States — Texas (no state income tax),USD,100000,79180,79180,20.8,1
+100000,au,Australia,AUD,151100,111101,73513,26.5,2
+100000,us-ca,United States — California,USD,100000,72825,72825,27.2,3
+100000,uk,United Kingdom — England,GBP,77000,55217,71683,28.3,4
+100000,ca,Canada — Ontario,CAD,142600,100132,70220,29.8,5
+100000,in,India — new regime,INR,9297000,6054670,65122,34.9,6
+100000,fr,"France — non-cadre, single",EUR,92400,59612,64541,35.5,7
+100000,de,Germany — Steuerklasse I,EUR,92400,54476,58981,41.0,8
+150000,us-tx,United States — Texas (no state income tax),USD,150000,113791,113791,24.1,1
+150000,us-ca,United States — California,USD,150000,102136,102136,31.9,2
+150000,au,Australia,AUD,226700,154281,102084,31.9,3
+150000,ca,Canada — Ontario,CAD,213900,138320,97000,35.3,4
+150000,uk,United Kingdom — England,GBP,115500,74447,96647,35.5,5
+150000,in,India — new regime,INR,13946000,8634645,92872,38.1,6
+150000,fr,"France — non-cadre, single",EUR,138500,84223,91188,39.2,7
+150000,de,Germany — Steuerklasse I,EUR,138500,78447,84934,43.4,8
+250000,us-tx,United States — Texas (no state income tax),USD,250000,183182,183182,26.7,1
+250000,us-ca,United States — California,USD,250000,160927,160927,35.6,2
+250000,au,Australia,AUD,377800,234364,155073,38.0,3
+250000,uk,United Kingdom — England,GBP,192600,113864,147818,40.9,4
+250000,ca,Canada — Ontario,CAD,356500,206393,144738,42.1,5
+250000,in,India — new regime,INR,23243000,13358900,143685,42.5,6
+250000,de,Germany — Steuerklasse I,EUR,230900,129904,140647,43.7,7
+250000,fr,"France — non-cadre, single",EUR,230900,128099,138693,44.5,8
