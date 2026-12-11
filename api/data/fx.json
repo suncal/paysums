@@ -1,0 +1,14 @@
+{
+ "asof": "2026-12-10",
+ "base": "USD",
+ "source": "European Central Bank euro foreign exchange reference rates (ECB), converted to per-USD",
+ "url": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml",
+ "rates": {
+  "USD": 1.0,
+  "EUR": 0.92123,
+  "GBP": 0.76848,
+  "CAD": 1.43068,
+  "AUD": 1.51875,
+  "INR": 92.77642
+ }
+}
